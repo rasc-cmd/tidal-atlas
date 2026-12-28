@@ -1,0 +1,5222 @@
+{
+  "start": 1798267078493,
+  "end": 1798268288750,
+  "spanMs": 1210257,
+  "workers": 20,
+  "lowerBoundCases": 381461,
+  "lowerBoundCandidates": 126937,
+  "verifiedAuthorCommands": 20,
+  "rows": [
+    {
+      "id": "01",
+      "name": "群岛联程渡轮",
+      "started": 1798267078489,
+      "ended": 1798268289212,
+      "sourceVersions": 3,
+      "evolution": 6439,
+      "completeCases": 19358,
+      "elapsed": 1210723,
+      "activeUntil": 1798268319045,
+      "commandAt": 1798266919579,
+      "turnStart": 1798266907860,
+      "hasSource": true,
+      "hasTest": true,
+      "hasBrief": true,
+      "authorOperations": 27,
+      "guideVersions": 5,
+      "testVersions": 3,
+      "observedChanges": [
+        {
+          "at": 1798267112486,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267187638,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267383005,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267443085,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267593368,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267698497,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798268015689,
+          "files": [
+            "test"
+          ]
+        }
+      ],
+      "authorCalls": [
+        1798267085086,
+        1798267089198,
+        1798267103329,
+        1798267110770,
+        1798267128335,
+        1798267151641,
+        1798267160845,
+        1798267173982,
+        1798267250672,
+        1798267254900,
+        1798267264355,
+        1798267351553,
+        1798267360346,
+        1798267368742,
+        1798267437869,
+        1798267501054,
+        1798267574910,
+        1798267586034,
+        1798267661267,
+        1798267682839,
+        1798267689824,
+        1798267695378,
+        1798267760906,
+        1798267775499,
+        1798267858398,
+        1798267932960,
+        1798267952454
+      ],
+      "cpuMs": 110531,
+      "boundCases": 19027,
+      "boundCandidates": 6339,
+      "minutes": [
+        {
+          "c": 35,
+          "runs": 105,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 5
+        },
+        {
+          "c": 174,
+          "runs": 532,
+          "files": [
+            "source"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 209,
+          "runs": 627,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 170,
+          "runs": 510,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 279,
+          "runs": 837,
+          "files": [],
+          "authorCalls": 3
+        },
+        {
+          "c": 140,
+          "runs": 420,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 1
+        },
+        {
+          "c": 137,
+          "runs": 411,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 0
+        },
+        {
+          "c": 216,
+          "runs": 648,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 509,
+          "runs": 1527,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 381,
+          "runs": 1143,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 455,
+          "runs": 1365,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 133,
+          "runs": 399,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 141,
+          "runs": 423,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 41,
+          "runs": 123,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 94,
+          "runs": 282,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 575,
+          "runs": 1725,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 0
+        },
+        {
+          "c": 507,
+          "runs": 1521,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 473,
+          "runs": 1419,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 198,
+          "runs": 594,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 448,
+          "runs": 1344,
+          "files": [],
+          "authorCalls": 0
+        }
+      ],
+      "changesInWindow": 2
+    },
+    {
+      "id": "02",
+      "name": "潮流储能班",
+      "started": 1798267078481,
+      "ended": 1798268288926,
+      "sourceVersions": 6,
+      "evolution": 6548,
+      "completeCases": 19715,
+      "elapsed": 1210445,
+      "activeUntil": 1798268319787,
+      "commandAt": 1798266926062,
+      "turnStart": 1798266913433,
+      "hasSource": true,
+      "hasTest": true,
+      "hasBrief": true,
+      "authorOperations": 30,
+      "guideVersions": 4,
+      "testVersions": 3,
+      "observedChanges": [
+        {
+          "at": 1798267142521,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267262815,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267292889,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267322913,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267337929,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267398024,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267413039,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267728550,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267803749,
+          "files": [
+            "guide"
+          ]
+        }
+      ],
+      "authorCalls": [
+        1798267086521,
+        1798267093812,
+        1798267103738,
+        1798267121326,
+        1798267207978,
+        1798267223036,
+        1798267245456,
+        1798267250112,
+        1798267313940,
+        1798267317030,
+        1798267321954,
+        1798267328021,
+        1798267331687,
+        1798267337394,
+        1798267376818,
+        1798267392641,
+        1798267397436,
+        1798267403620,
+        1798267432153,
+        1798267494429,
+        1798267606378,
+        1798267623637,
+        1798267715375,
+        1798267719738,
+        1798267776156,
+        1798267796182,
+        1798267899371,
+        1798267956646,
+        1798267969000,
+        1798268028700
+      ],
+      "cpuMs": 106016,
+      "boundCases": 19348,
+      "boundCandidates": 6436,
+      "minutes": [
+        {
+          "c": 57,
+          "runs": 181,
+          "files": [],
+          "authorCalls": 4
+        },
+        {
+          "c": 168,
+          "runs": 504,
+          "files": [
+            "source"
+          ],
+          "authorCalls": 0
+        },
+        {
+          "c": 185,
+          "runs": 555,
+          "files": [],
+          "authorCalls": 4
+        },
+        {
+          "c": 214,
+          "runs": 652,
+          "files": [
+            "source",
+            "source"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 177,
+          "runs": 531,
+          "files": [
+            "test",
+            "guide"
+          ],
+          "authorCalls": 5
+        },
+        {
+          "c": 165,
+          "runs": 495,
+          "files": [
+            "guide",
+            "test"
+          ],
+          "authorCalls": 4
+        },
+        {
+          "c": 109,
+          "runs": 327,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 166,
+          "runs": 498,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 552,
+          "runs": 1656,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 484,
+          "runs": 1452,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 462,
+          "runs": 1396,
+          "files": [
+            "source"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 161,
+          "runs": 483,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 104,
+          "runs": 312,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 0
+        },
+        {
+          "c": 41,
+          "runs": 123,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 95,
+          "runs": 285,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 581,
+          "runs": 1743,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 523,
+          "runs": 1569,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 506,
+          "runs": 1518,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 173,
+          "runs": 519,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 480,
+          "runs": 1440,
+          "files": [],
+          "authorCalls": 0
+        }
+      ],
+      "changesInWindow": 5
+    },
+    {
+      "id": "03",
+      "name": "河口蓄洪湿地",
+      "started": 1798267078485,
+      "ended": 1798268289245,
+      "sourceVersions": 4,
+      "evolution": 5404,
+      "completeCases": 16263,
+      "elapsed": 1210760,
+      "activeUntil": 1798268317684,
+      "commandAt": 1798266930325,
+      "turnStart": 1798266918235,
+      "hasSource": true,
+      "hasTest": true,
+      "hasBrief": true,
+      "authorOperations": 33,
+      "guideVersions": 4,
+      "testVersions": 3,
+      "observedChanges": [
+        {
+          "at": 1798267307903,
+          "files": [
+            "source",
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267337929,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267352956,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267367988,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267443085,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267668445,
+          "files": [
+            "guide"
+          ]
+        }
+      ],
+      "authorCalls": [
+        1798267084255,
+        1798267094853,
+        1798267109765,
+        1798267120391,
+        1798267192530,
+        1798267200150,
+        1798267210794,
+        1798267218242,
+        1798267241840,
+        1798267252771,
+        1798267273845,
+        1798267282498,
+        1798267300872,
+        1798267308257,
+        1798267323358,
+        1798267329920,
+        1798267343872,
+        1798267420752,
+        1798267431875,
+        1798267439452,
+        1798267571156,
+        1798267578177,
+        1798267649603,
+        1798267657220,
+        1798267787319,
+        1798267798008,
+        1798267943895,
+        1798267954455,
+        1798267967531,
+        1798267985450,
+        1798268059529,
+        1798268074048,
+        1798268150013
+      ],
+      "cpuMs": 98516,
+      "boundCases": 15962,
+      "boundCandidates": 5314,
+      "minutes": [
+        {
+          "c": 9,
+          "runs": 27,
+          "files": [],
+          "authorCalls": 4
+        },
+        {
+          "c": 57,
+          "runs": 171,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 66,
+          "runs": 198,
+          "files": [],
+          "authorCalls": 5
+        },
+        {
+          "c": 76,
+          "runs": 238,
+          "files": [
+            "source",
+            "guide"
+          ],
+          "authorCalls": 4
+        },
+        {
+          "c": 95,
+          "runs": 295,
+          "files": [
+            "test",
+            "test",
+            "source"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 106,
+          "runs": 318,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 51,
+          "runs": 153,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 1
+        },
+        {
+          "c": 94,
+          "runs": 282,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 418,
+          "runs": 1254,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 486,
+          "runs": 1458,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 526,
+          "runs": 1578,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 140,
+          "runs": 420,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 129,
+          "runs": 387,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 15,
+          "runs": 45,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 86,
+          "runs": 258,
+          "files": [],
+          "authorCalls": 3
+        },
+        {
+          "c": 514,
+          "runs": 1542,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 509,
+          "runs": 1527,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 462,
+          "runs": 1386,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 149,
+          "runs": 447,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 442,
+          "runs": 1326,
+          "files": [],
+          "authorCalls": 0
+        }
+      ],
+      "changesInWindow": 3
+    },
+    {
+      "id": "04",
+      "name": "群岛黑启动",
+      "started": 1798267078486,
+      "ended": 1798268288750,
+      "sourceVersions": 4,
+      "evolution": 7105,
+      "completeCases": 21366,
+      "elapsed": 1210264,
+      "activeUntil": 1798268326810,
+      "commandAt": 1798266936827,
+      "turnStart": 1798266924614,
+      "hasSource": true,
+      "hasTest": true,
+      "hasBrief": true,
+      "authorOperations": 37,
+      "guideVersions": 5,
+      "testVersions": 5,
+      "observedChanges": [
+        {
+          "at": 1798267292889,
+          "files": [
+            "source",
+            "test"
+          ]
+        },
+        {
+          "at": 1798267383005,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267428056,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267548270,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267638420,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267653431,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267743572,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267803749,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798268216375,
+          "files": [
+            "guide"
+          ]
+        }
+      ],
+      "authorCalls": [
+        1798267081328,
+        1798267098325,
+        1798267102448,
+        1798267113542,
+        1798267118053,
+        1798267123182,
+        1798267129418,
+        1798267135857,
+        1798267149191,
+        1798267158793,
+        1798267181567,
+        1798267210513,
+        1798267230342,
+        1798267279202,
+        1798267286150,
+        1798267297541,
+        1798267370717,
+        1798267377144,
+        1798267399400,
+        1798267416102,
+        1798267483041,
+        1798267498534,
+        1798267603076,
+        1798267609829,
+        1798267629711,
+        1798267638047,
+        1798267643169,
+        1798267728308,
+        1798267740785,
+        1798267748064,
+        1798267810505,
+        1798267821218,
+        1798267899946,
+        1798268014027,
+        1798268119372,
+        1798268155042,
+        1798268257686
+      ],
+      "cpuMs": 126000,
+      "boundCases": 21062,
+      "boundCandidates": 7014,
+      "minutes": [
+        {
+          "c": 7,
+          "runs": 21,
+          "files": [],
+          "authorCalls": 8
+        },
+        {
+          "c": 80,
+          "runs": 240,
+          "files": [],
+          "authorCalls": 3
+        },
+        {
+          "c": 295,
+          "runs": 885,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 151,
+          "runs": 463,
+          "files": [
+            "source",
+            "test"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 135,
+          "runs": 405,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 288,
+          "runs": 864,
+          "files": [
+            "guide",
+            "test"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 218,
+          "runs": 654,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 195,
+          "runs": 585,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 1
+        },
+        {
+          "c": 697,
+          "runs": 2091,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 398,
+          "runs": 1204,
+          "files": [
+            "test",
+            "source"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 517,
+          "runs": 1551,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 193,
+          "runs": 579,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 149,
+          "runs": 447,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 39,
+          "runs": 117,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 127,
+          "runs": 381,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 582,
+          "runs": 1746,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 550,
+          "runs": 1650,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 483,
+          "runs": 1449,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 289,
+          "runs": 867,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 0
+        },
+        {
+          "c": 514,
+          "runs": 1542,
+          "files": [],
+          "authorCalls": 1
+        }
+      ],
+      "changesInWindow": 3
+    },
+    {
+      "id": "05",
+      "name": "六区分水簿",
+      "started": 1798267078491,
+      "ended": 1798268288956,
+      "sourceVersions": 4,
+      "evolution": 5964,
+      "completeCases": 17943,
+      "elapsed": 1210465,
+      "activeUntil": 1798268328800,
+      "commandAt": 1798266943716,
+      "turnStart": 1798266929771,
+      "hasSource": true,
+      "hasTest": true,
+      "hasBrief": true,
+      "authorOperations": 25,
+      "guideVersions": 2,
+      "testVersions": 3,
+      "observedChanges": [
+        {
+          "at": 1798267247767,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267337929,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267533249,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267758594,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267773647,
+          "files": [
+            "source"
+          ]
+        }
+      ],
+      "authorCalls": [
+        1798267091002,
+        1798267106217,
+        1798267121317,
+        1798267135836,
+        1798267150301,
+        1798267220134,
+        1798267231336,
+        1798267241205,
+        1798267243516,
+        1798267257000,
+        1798267324670,
+        1798267387192,
+        1798267457997,
+        1798267526282,
+        1798267533194,
+        1798267539388,
+        1798267549526,
+        1798267668050,
+        1798267739546,
+        1798267747346,
+        1798267808940,
+        1798267939507,
+        1798267949974,
+        1798267960959,
+        1798268038662
+      ],
+      "cpuMs": 106641,
+      "boundCases": 17663,
+      "boundCandidates": 5881,
+      "minutes": [
+        {
+          "c": 21,
+          "runs": 63,
+          "files": [],
+          "authorCalls": 4
+        },
+        {
+          "c": 140,
+          "runs": 420,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 217,
+          "runs": 651,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 5
+        },
+        {
+          "c": 174,
+          "runs": 522,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 100,
+          "runs": 300,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 1
+        },
+        {
+          "c": 161,
+          "runs": 483,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 106,
+          "runs": 318,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 120,
+          "runs": 360,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 4
+        },
+        {
+          "c": 469,
+          "runs": 1407,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 462,
+          "runs": 1386,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 454,
+          "runs": 1362,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 143,
+          "runs": 449,
+          "files": [
+            "source",
+            "source"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 128,
+          "runs": 384,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 67,
+          "runs": 201,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 83,
+          "runs": 249,
+          "files": [],
+          "authorCalls": 3
+        },
+        {
+          "c": 511,
+          "runs": 1533,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 516,
+          "runs": 1548,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 453,
+          "runs": 1359,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 164,
+          "runs": 492,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 452,
+          "runs": 1356,
+          "files": [],
+          "authorCalls": 0
+        }
+      ],
+      "changesInWindow": 3
+    },
+    {
+      "id": "06",
+      "name": "鲜货接力签收",
+      "started": 1798267078487,
+      "ended": 1798268289223,
+      "sourceVersions": 5,
+      "evolution": 5799,
+      "completeCases": 17458,
+      "elapsed": 1210736,
+      "activeUntil": 1798268329330,
+      "commandAt": 1798266945818,
+      "turnStart": 1798266934560,
+      "hasSource": true,
+      "hasTest": true,
+      "hasBrief": true,
+      "authorOperations": 30,
+      "guideVersions": 5,
+      "testVersions": 3,
+      "observedChanges": [
+        {
+          "at": 1798267127504,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267262815,
+          "files": [
+            "source",
+            "test"
+          ]
+        },
+        {
+          "at": 1798267292889,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267443085,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267638420,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267728550,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267743572,
+          "files": [
+            "test",
+            "guide"
+          ]
+        }
+      ],
+      "authorCalls": [
+        1798267098847,
+        1798267103191,
+        1798267113455,
+        1798267119096,
+        1798267144790,
+        1798267170223,
+        1798267243581,
+        1798267248675,
+        1798267256846,
+        1798267259713,
+        1798267263350,
+        1798267334310,
+        1798267339606,
+        1798267342990,
+        1798267346911,
+        1798267355238,
+        1798267424927,
+        1798267434109,
+        1798267441490,
+        1798267634879,
+        1798267641659,
+        1798267705923,
+        1798267724028,
+        1798267734736,
+        1798267741364,
+        1798267803025,
+        1798267879475,
+        1798267949728,
+        1798267959840,
+        1798268108575
+      ],
+      "cpuMs": 94797,
+      "boundCases": 17277,
+      "boundCandidates": 5749,
+      "minutes": [
+        {
+          "c": 14,
+          "runs": 42,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 4
+        },
+        {
+          "c": 65,
+          "runs": 195,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 92,
+          "runs": 276,
+          "files": [],
+          "authorCalls": 3
+        },
+        {
+          "c": 111,
+          "runs": 343,
+          "files": [
+            "source",
+            "test",
+            "source"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 127,
+          "runs": 381,
+          "files": [],
+          "authorCalls": 5
+        },
+        {
+          "c": 98,
+          "runs": 294,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 53,
+          "runs": 159,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 1
+        },
+        {
+          "c": 141,
+          "runs": 423,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 300,
+          "runs": 900,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 531,
+          "runs": 1593,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 482,
+          "runs": 1456,
+          "files": [
+            "source"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 141,
+          "runs": 423,
+          "files": [
+            "test",
+            "guide"
+          ],
+          "authorCalls": 1
+        },
+        {
+          "c": 144,
+          "runs": 432,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 32,
+          "runs": 96,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 97,
+          "runs": 291,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 592,
+          "runs": 1776,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 566,
+          "runs": 1698,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 467,
+          "runs": 1401,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 237,
+          "runs": 711,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 442,
+          "runs": 1326,
+          "files": [],
+          "authorCalls": 0
+        }
+      ],
+      "changesInWindow": 4
+    },
+    {
+      "id": "07",
+      "name": "桥头分流班",
+      "started": 1798267078491,
+      "ended": 1798268289076,
+      "sourceVersions": 6,
+      "evolution": 7059,
+      "completeCases": 21248,
+      "elapsed": 1210585,
+      "activeUntil": 1798268318905,
+      "commandAt": 1798266951895,
+      "turnStart": 1798266939733,
+      "hasSource": true,
+      "hasTest": true,
+      "hasBrief": true,
+      "authorOperations": 39,
+      "guideVersions": 9,
+      "testVersions": 6,
+      "observedChanges": [
+        {
+          "at": 1798267142521,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267202684,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267217716,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267247767,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267337929,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267352956,
+          "files": [
+            "source",
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267383005,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267413039,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267638420,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267728550,
+          "files": [
+            "source",
+            "test",
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267894177,
+          "files": [
+            "test",
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267970107,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798268076961,
+          "files": [
+            "guide"
+          ]
+        }
+      ],
+      "authorCalls": [
+        1798267096216,
+        1798267101805,
+        1798267109442,
+        1798267130988,
+        1798267159730,
+        1798267174930,
+        1798267185931,
+        1798267200580,
+        1798267217207,
+        1798267230419,
+        1798267242140,
+        1798267300039,
+        1798267308855,
+        1798267322514,
+        1798267333530,
+        1798267340767,
+        1798267359151,
+        1798267369148,
+        1798267374300,
+        1798267411182,
+        1798267470708,
+        1798267483259,
+        1798267586836,
+        1798267597525,
+        1798267637176,
+        1798267702145,
+        1798267710797,
+        1798267717318,
+        1798267721066,
+        1798267727808,
+        1798267814657,
+        1798267880813,
+        1798267891433,
+        1798267941425,
+        1798267953172,
+        1798267965308,
+        1798267985183,
+        1798268072881,
+        1798268091063
+      ],
+      "cpuMs": 127249,
+      "boundCases": 21070,
+      "boundCandidates": 7010,
+      "minutes": [
+        {
+          "c": 12,
+          "runs": 36,
+          "files": [],
+          "authorCalls": 4
+        },
+        {
+          "c": 93,
+          "runs": 279,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 97,
+          "runs": 291,
+          "files": [
+            "test",
+            "source",
+            "guide"
+          ],
+          "authorCalls": 4
+        },
+        {
+          "c": 106,
+          "runs": 318,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 121,
+          "runs": 373,
+          "files": [
+            "test",
+            "source",
+            "guide"
+          ],
+          "authorCalls": 6
+        },
+        {
+          "c": 301,
+          "runs": 903,
+          "files": [
+            "guide",
+            "test"
+          ],
+          "authorCalls": 1
+        },
+        {
+          "c": 270,
+          "runs": 810,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 328,
+          "runs": 984,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 598,
+          "runs": 1794,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 487,
+          "runs": 1461,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 1
+        },
+        {
+          "c": 454,
+          "runs": 1372,
+          "files": [
+            "source",
+            "test",
+            "guide"
+          ],
+          "authorCalls": 5
+        },
+        {
+          "c": 297,
+          "runs": 891,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 203,
+          "runs": 609,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 28,
+          "runs": 84,
+          "files": [
+            "test",
+            "guide"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 51,
+          "runs": 153,
+          "files": [
+            "source"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 550,
+          "runs": 1650,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 577,
+          "runs": 1731,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 415,
+          "runs": 1245,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 433,
+          "runs": 1299,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 451,
+          "runs": 1353,
+          "files": [],
+          "authorCalls": 0
+        }
+      ],
+      "changesInWindow": 5
+    },
+    {
+      "id": "08",
+      "name": "巡回照护班",
+      "started": 1798267078489,
+      "ended": 1798268289283,
+      "sourceVersions": 4,
+      "evolution": 6638,
+      "completeCases": 19965,
+      "elapsed": 1210794,
+      "activeUntil": 1798268326445,
+      "commandAt": 1798266958007,
+      "turnStart": 1798266946238,
+      "hasSource": true,
+      "hasTest": true,
+      "hasBrief": true,
+      "authorOperations": 33,
+      "guideVersions": 4,
+      "testVersions": 4,
+      "observedChanges": [
+        {
+          "at": 1798267142521,
+          "files": [
+            "source",
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267217716,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267292889,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267593368,
+          "files": [
+            "source",
+            "test",
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267788691,
+          "files": [
+            "test"
+          ]
+        }
+      ],
+      "authorCalls": [
+        1798267080530,
+        1798267089250,
+        1798267095459,
+        1798267110766,
+        1798267116527,
+        1798267134517,
+        1798267144996,
+        1798267153245,
+        1798267178468,
+        1798267203251,
+        1798267216036,
+        1798267280912,
+        1798267284431,
+        1798267328613,
+        1798267336661,
+        1798267387092,
+        1798267442109,
+        1798267456725,
+        1798267550424,
+        1798267565176,
+        1798267578631,
+        1798267584550,
+        1798267588208,
+        1798267605351,
+        1798267722566,
+        1798267782673,
+        1798267794673,
+        1798267887033,
+        1798267906187,
+        1798268000776,
+        1798268062113,
+        1798268114892,
+        1798268225797
+      ],
+      "cpuMs": 118173,
+      "boundCases": 19790,
+      "boundCandidates": 6590,
+      "minutes": [
+        {
+          "c": 3,
+          "runs": 9,
+          "files": [],
+          "authorCalls": 6
+        },
+        {
+          "c": 75,
+          "runs": 225,
+          "files": [
+            "source",
+            "guide"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 150,
+          "runs": 450,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 178,
+          "runs": 534,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 163,
+          "runs": 489,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 160,
+          "runs": 480,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 208,
+          "runs": 624,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 204,
+          "runs": 612,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 592,
+          "runs": 1786,
+          "files": [
+            "source",
+            "test",
+            "guide"
+          ],
+          "authorCalls": 5
+        },
+        {
+          "c": 518,
+          "runs": 1554,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 403,
+          "runs": 1209,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 192,
+          "runs": 576,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 209,
+          "runs": 627,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 41,
+          "runs": 123,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 91,
+          "runs": 273,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 571,
+          "runs": 1713,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 635,
+          "runs": 1905,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 526,
+          "runs": 1578,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 173,
+          "runs": 519,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 456,
+          "runs": 1368,
+          "files": [],
+          "authorCalls": 1
+        }
+      ],
+      "changesInWindow": 3
+    },
+    {
+      "id": "09",
+      "name": "潮窗鱼市",
+      "started": 1798267078479,
+      "ended": 1798268289146,
+      "sourceVersions": 4,
+      "evolution": 7061,
+      "completeCases": 21234,
+      "elapsed": 1210667,
+      "activeUntil": 1798268336250,
+      "commandAt": 1798266964987,
+      "turnStart": 1798266951103,
+      "hasSource": true,
+      "hasTest": true,
+      "hasBrief": true,
+      "authorOperations": 25,
+      "guideVersions": 4,
+      "testVersions": 6,
+      "observedChanges": [
+        {
+          "at": 1798267112486,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267127504,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267157545,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267202684,
+          "files": [
+            "source",
+            "test"
+          ]
+        },
+        {
+          "at": 1798267217716,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267307903,
+          "files": [
+            "source",
+            "test"
+          ]
+        },
+        {
+          "at": 1798267352956,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267608390,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267848929,
+          "files": [
+            "test"
+          ]
+        }
+      ],
+      "authorCalls": [
+        1798267084293,
+        1798267101383,
+        1798267106420,
+        1798267120147,
+        1798267125673,
+        1798267151590,
+        1798267178875,
+        1798267188735,
+        1798267197615,
+        1798267210455,
+        1798267284421,
+        1798267296050,
+        1798267301164,
+        1798267308891,
+        1798267324963,
+        1798267334650,
+        1798267343589,
+        1798267352036,
+        1798267568467,
+        1798267586812,
+        1798267604120,
+        1798267834077,
+        1798267842173,
+        1798267851513,
+        1798268124555
+      ],
+      "cpuMs": 137078,
+      "boundCases": 21156,
+      "boundCandidates": 7042,
+      "minutes": [
+        {
+          "c": 19,
+          "runs": 57,
+          "files": [
+            "test",
+            "guide"
+          ],
+          "authorCalls": 5
+        },
+        {
+          "c": 52,
+          "runs": 166,
+          "files": [
+            "source"
+          ],
+          "authorCalls": 4
+        },
+        {
+          "c": 144,
+          "runs": 432,
+          "files": [
+            "source",
+            "test",
+            "guide"
+          ],
+          "authorCalls": 1
+        },
+        {
+          "c": 127,
+          "runs": 391,
+          "files": [
+            "source",
+            "test"
+          ],
+          "authorCalls": 4
+        },
+        {
+          "c": 164,
+          "runs": 492,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 4
+        },
+        {
+          "c": 139,
+          "runs": 417,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 372,
+          "runs": 1116,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 184,
+          "runs": 552,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 477,
+          "runs": 1431,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 355,
+          "runs": 1065,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 384,
+          "runs": 1152,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 138,
+          "runs": 414,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 173,
+          "runs": 519,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 37,
+          "runs": 111,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 282,
+          "runs": 846,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 794,
+          "runs": 2382,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 741,
+          "runs": 2223,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 496,
+          "runs": 1488,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 325,
+          "runs": 975,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 493,
+          "runs": 1479,
+          "files": [],
+          "authorCalls": 0
+        }
+      ],
+      "changesInWindow": 3
+    },
+    {
+      "id": "10",
+      "name": "群岛工务债券",
+      "started": 1798267078486,
+      "ended": 1798268289068,
+      "sourceVersions": 4,
+      "evolution": 5192,
+      "completeCases": 15627,
+      "elapsed": 1210582,
+      "activeUntil": 1798268319193,
+      "commandAt": 1798266971733,
+      "turnStart": 1798266956638,
+      "hasSource": true,
+      "hasTest": true,
+      "hasBrief": true,
+      "authorOperations": 26,
+      "guideVersions": 3,
+      "testVersions": 5,
+      "observedChanges": [
+        {
+          "at": 1798267202684,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267337929,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267367988,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267503188,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267533249,
+          "files": [
+            "test",
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267683476,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798268031118,
+          "files": [
+            "guide"
+          ]
+        }
+      ],
+      "authorCalls": [
+        1798267078681,
+        1798267102455,
+        1798267119006,
+        1798267129450,
+        1798267134643,
+        1798267154776,
+        1798267166971,
+        1798267180209,
+        1798267194913,
+        1798267333146,
+        1798267337380,
+        1798267344735,
+        1798267354994,
+        1798267498168,
+        1798267511040,
+        1798267518156,
+        1798267525397,
+        1798267531924,
+        1798267534909,
+        1798267672689,
+        1798267681629,
+        1798267818938,
+        1798267975225,
+        1798267987614,
+        1798267999185,
+        1798268018748
+      ],
+      "cpuMs": 94094,
+      "boundCases": 15290,
+      "boundCandidates": 5090,
+      "minutes": [
+        {
+          "c": 7,
+          "runs": 21,
+          "files": [],
+          "authorCalls": 5
+        },
+        {
+          "c": 52,
+          "runs": 166,
+          "files": [],
+          "authorCalls": 4
+        },
+        {
+          "c": 98,
+          "runs": 294,
+          "files": [
+            "source"
+          ],
+          "authorCalls": 0
+        },
+        {
+          "c": 88,
+          "runs": 264,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 108,
+          "runs": 334,
+          "files": [
+            "test",
+            "source"
+          ],
+          "authorCalls": 4
+        },
+        {
+          "c": 58,
+          "runs": 174,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 57,
+          "runs": 171,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 126,
+          "runs": 378,
+          "files": [
+            "test",
+            "test",
+            "guide"
+          ],
+          "authorCalls": 5
+        },
+        {
+          "c": 397,
+          "runs": 1191,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 358,
+          "runs": 1074,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 412,
+          "runs": 1236,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 1
+        },
+        {
+          "c": 122,
+          "runs": 366,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 149,
+          "runs": 447,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 28,
+          "runs": 84,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 94,
+          "runs": 282,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 547,
+          "runs": 1641,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 510,
+          "runs": 1530,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 462,
+          "runs": 1386,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 179,
+          "runs": 537,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 424,
+          "runs": 1272,
+          "files": [],
+          "authorCalls": 0
+        }
+      ],
+      "changesInWindow": 3
+    },
+    {
+      "id": "11",
+      "name": "梯田留春水",
+      "started": 1798267078484,
+      "ended": 1798268289020,
+      "sourceVersions": 4,
+      "evolution": 8266,
+      "completeCases": 24849,
+      "elapsed": 1210536,
+      "activeUntil": 1798268349862,
+      "commandAt": 1798266979008,
+      "turnStart": 1798266964206,
+      "hasSource": true,
+      "hasTest": true,
+      "hasBrief": true,
+      "authorOperations": 37,
+      "guideVersions": 6,
+      "testVersions": 5,
+      "observedChanges": [
+        {
+          "at": 1798267127504,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267142521,
+          "files": [
+            "source",
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267187638,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267292889,
+          "files": [
+            "source",
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267307903,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267322913,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267367988,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267443085,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267623403,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267848929,
+          "files": [
+            "guide"
+          ]
+        }
+      ],
+      "authorCalls": [
+        1798267078521,
+        1798267094268,
+        1798267100955,
+        1798267122157,
+        1798267140842,
+        1798267149826,
+        1798267162135,
+        1798267167850,
+        1798267181315,
+        1798267207197,
+        1798267215268,
+        1798267222911,
+        1798267229386,
+        1798267250787,
+        1798267263651,
+        1798267269613,
+        1798267278660,
+        1798267286195,
+        1798267293257,
+        1798267301101,
+        1798267311094,
+        1798267331530,
+        1798267345930,
+        1798267356006,
+        1798267364756,
+        1798267431294,
+        1798267437490,
+        1798267502319,
+        1798267517204,
+        1798267619535,
+        1798267758209,
+        1798267825224,
+        1798267833595,
+        1798267846750,
+        1798267979037,
+        1798268053183,
+        1798268191088
+      ],
+      "cpuMs": 145187,
+      "boundCases": 24762,
+      "boundCandidates": 8244,
+      "minutes": [
+        {
+          "c": 116,
+          "runs": 358,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 4
+        },
+        {
+          "c": 171,
+          "runs": 523,
+          "files": [
+            "source",
+            "guide",
+            "source"
+          ],
+          "authorCalls": 5
+        },
+        {
+          "c": 249,
+          "runs": 747,
+          "files": [],
+          "authorCalls": 5
+        },
+        {
+          "c": 186,
+          "runs": 568,
+          "files": [
+            "source",
+            "guide",
+            "test"
+          ],
+          "authorCalls": 7
+        },
+        {
+          "c": 216,
+          "runs": 648,
+          "files": [
+            "test",
+            "guide"
+          ],
+          "authorCalls": 4
+        },
+        {
+          "c": 305,
+          "runs": 915,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 153,
+          "runs": 459,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 0
+        },
+        {
+          "c": 301,
+          "runs": 903,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 646,
+          "runs": 1938,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 615,
+          "runs": 1845,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 1
+        },
+        {
+          "c": 500,
+          "runs": 1500,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 342,
+          "runs": 1026,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 175,
+          "runs": 525,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 106,
+          "runs": 318,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 114,
+          "runs": 342,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 731,
+          "runs": 2193,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 735,
+          "runs": 2205,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 487,
+          "runs": 1461,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 281,
+          "runs": 843,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 538,
+          "runs": 1614,
+          "files": [],
+          "authorCalls": 0
+        }
+      ],
+      "changesInWindow": 3
+    },
+    {
+      "id": "12",
+      "name": "六区同一本账",
+      "started": 1798267078490,
+      "ended": 1798268289233,
+      "sourceVersions": 4,
+      "evolution": 7865,
+      "completeCases": 23646,
+      "elapsed": 1210743,
+      "activeUntil": 1798268324483,
+      "commandAt": 1798266986503,
+      "turnStart": 1798266971032,
+      "hasSource": true,
+      "hasTest": true,
+      "hasBrief": true,
+      "authorOperations": 28,
+      "guideVersions": 4,
+      "testVersions": 5,
+      "observedChanges": [
+        {
+          "at": 1798267112486,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267187638,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267202684,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267217716,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267367988,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267383005,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267398024,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267608390,
+          "files": [
+            "test"
+          ]
+        }
+      ],
+      "authorCalls": [
+        1798267098033,
+        1798267103751,
+        1798267110355,
+        1798267122090,
+        1798267136033,
+        1798267149476,
+        1798267165047,
+        1798267170146,
+        1798267177450,
+        1798267192680,
+        1798267199038,
+        1798267210145,
+        1798267220067,
+        1798267225810,
+        1798267232033,
+        1798267331240,
+        1798267351696,
+        1798267360145,
+        1798267365446,
+        1798267374647,
+        1798267387469,
+        1798267441148,
+        1798267589400,
+        1798267597244,
+        1798267680942,
+        1798267734881,
+        1798267890046,
+        1798267966580
+      ],
+      "cpuMs": 133329,
+      "boundCases": 23483,
+      "boundCandidates": 7821,
+      "minutes": [
+        {
+          "c": 35,
+          "runs": 105,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 5
+        },
+        {
+          "c": 213,
+          "runs": 649,
+          "files": [
+            "source"
+          ],
+          "authorCalls": 5
+        },
+        {
+          "c": 273,
+          "runs": 819,
+          "files": [
+            "guide",
+            "test"
+          ],
+          "authorCalls": 5
+        },
+        {
+          "c": 324,
+          "runs": 972,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 287,
+          "runs": 871,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 5
+        },
+        {
+          "c": 283,
+          "runs": 849,
+          "files": [
+            "source",
+            "guide"
+          ],
+          "authorCalls": 1
+        },
+        {
+          "c": 205,
+          "runs": 615,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 194,
+          "runs": 582,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 625,
+          "runs": 1875,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 471,
+          "runs": 1413,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 455,
+          "runs": 1365,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 280,
+          "runs": 840,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 270,
+          "runs": 810,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 47,
+          "runs": 141,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 105,
+          "runs": 315,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 668,
+          "runs": 2004,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 591,
+          "runs": 1773,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 497,
+          "runs": 1491,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 305,
+          "runs": 915,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 425,
+          "runs": 1275,
+          "files": [],
+          "authorCalls": 0
+        }
+      ],
+      "changesInWindow": 3
+    },
+    {
+      "id": "13",
+      "name": "群岛测绘队",
+      "started": 1798267078493,
+      "ended": 1798268288781,
+      "sourceVersions": 5,
+      "evolution": 6737,
+      "completeCases": 20272,
+      "elapsed": 1210288,
+      "activeUntil": 1798268326910,
+      "commandAt": 1798266994879,
+      "turnStart": 1798266978297,
+      "hasSource": true,
+      "hasTest": true,
+      "hasBrief": true,
+      "authorOperations": 35,
+      "guideVersions": 7,
+      "testVersions": 4,
+      "observedChanges": [
+        {
+          "at": 1798267112486,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267142521,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267172606,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267187638,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267202684,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267217716,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267232734,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267262815,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267277860,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267292889,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267503188,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267698497,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267713529,
+          "files": [
+            "guide"
+          ]
+        }
+      ],
+      "authorCalls": [
+        1798267085469,
+        1798267091992,
+        1798267102503,
+        1798267109567,
+        1798267115422,
+        1798267129882,
+        1798267140883,
+        1798267146899,
+        1798267152063,
+        1798267163571,
+        1798267173353,
+        1798267185260,
+        1798267197257,
+        1798267211026,
+        1798267228185,
+        1798267232940,
+        1798267245162,
+        1798267254216,
+        1798267261733,
+        1798267267966,
+        1798267281483,
+        1798267284190,
+        1798267469374,
+        1798267488150,
+        1798267496477,
+        1798267678858,
+        1798267685150,
+        1798267690154,
+        1798267700455,
+        1798267704740,
+        1798267711124,
+        1798267713750,
+        1798267917983,
+        1798267941346,
+        1798267950340
+      ],
+      "cpuMs": 117796,
+      "boundCases": 20032,
+      "boundCandidates": 6664,
+      "minutes": [
+        {
+          "c": 33,
+          "runs": 99,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 6
+        },
+        {
+          "c": 45,
+          "runs": 145,
+          "files": [
+            "source",
+            "guide",
+            "source"
+          ],
+          "authorCalls": 7
+        },
+        {
+          "c": 120,
+          "runs": 360,
+          "files": [
+            "guide",
+            "source",
+            "test"
+          ],
+          "authorCalls": 5
+        },
+        {
+          "c": 117,
+          "runs": 351,
+          "files": [
+            "test",
+            "source",
+            "guide"
+          ],
+          "authorCalls": 4
+        },
+        {
+          "c": 239,
+          "runs": 717,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 183,
+          "runs": 549,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 233,
+          "runs": 699,
+          "files": [],
+          "authorCalls": 3
+        },
+        {
+          "c": 250,
+          "runs": 750,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 0
+        },
+        {
+          "c": 518,
+          "runs": 1554,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 563,
+          "runs": 1689,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 476,
+          "runs": 1428,
+          "files": [
+            "guide",
+            "guide"
+          ],
+          "authorCalls": 7
+        },
+        {
+          "c": 318,
+          "runs": 954,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 127,
+          "runs": 381,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 28,
+          "runs": 84,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 107,
+          "runs": 321,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 532,
+          "runs": 1596,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 525,
+          "runs": 1575,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 500,
+          "runs": 1500,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 194,
+          "runs": 582,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 510,
+          "runs": 1530,
+          "files": [],
+          "authorCalls": 0
+        }
+      ],
+      "changesInWindow": 4
+    },
+    {
+      "id": "14",
+      "name": "群岛联合观测",
+      "started": 1798267078491,
+      "ended": 1798268288794,
+      "sourceVersions": 6,
+      "evolution": 5720,
+      "completeCases": 17231,
+      "elapsed": 1210303,
+      "activeUntil": 1798268314824,
+      "commandAt": 1798267004895,
+      "turnStart": 1798266986449,
+      "hasSource": true,
+      "hasTest": true,
+      "hasBrief": true,
+      "authorOperations": 31,
+      "guideVersions": 5,
+      "testVersions": 4,
+      "observedChanges": [
+        {
+          "at": 1798267142521,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267217716,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267232734,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267247767,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267292889,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267443085,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267488175,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267638420,
+          "files": [
+            "source",
+            "test"
+          ]
+        },
+        {
+          "at": 1798267653431,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267803749,
+          "files": [
+            "guide"
+          ]
+        }
+      ],
+      "authorCalls": [
+        1798267084788,
+        1798267104282,
+        1798267109986,
+        1798267129341,
+        1798267137317,
+        1798267155148,
+        1798267198786,
+        1798267208846,
+        1798267224727,
+        1798267232917,
+        1798267239590,
+        1798267244883,
+        1798267252912,
+        1798267263395,
+        1798267415246,
+        1798267429748,
+        1798267436140,
+        1798267440072,
+        1798267448240,
+        1798267586844,
+        1798267602820,
+        1798267627473,
+        1798267633996,
+        1798267639395,
+        1798267764344,
+        1798267776734,
+        1798267791180,
+        1798267801154,
+        1798267933227,
+        1798267948535,
+        1798268095567
+      ],
+      "cpuMs": 91874,
+      "boundCases": 16930,
+      "boundCandidates": 5630,
+      "minutes": [
+        {
+          "c": 1,
+          "runs": 3,
+          "files": [],
+          "authorCalls": 5
+        },
+        {
+          "c": 94,
+          "runs": 282,
+          "files": [
+            "source"
+          ],
+          "authorCalls": 1
+        },
+        {
+          "c": 74,
+          "runs": 222,
+          "files": [
+            "source",
+            "guide",
+            "guide"
+          ],
+          "authorCalls": 7
+        },
+        {
+          "c": 96,
+          "runs": 288,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 1
+        },
+        {
+          "c": 151,
+          "runs": 453,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 81,
+          "runs": 243,
+          "files": [],
+          "authorCalls": 3
+        },
+        {
+          "c": 25,
+          "runs": 75,
+          "files": [
+            "test",
+            "source"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 166,
+          "runs": 498,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 436,
+          "runs": 1308,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 343,
+          "runs": 1039,
+          "files": [
+            "source",
+            "test",
+            "guide"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 525,
+          "runs": 1575,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 153,
+          "runs": 459,
+          "files": [],
+          "authorCalls": 3
+        },
+        {
+          "c": 139,
+          "runs": 417,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 1
+        },
+        {
+          "c": 55,
+          "runs": 165,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 100,
+          "runs": 300,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 578,
+          "runs": 1734,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 559,
+          "runs": 1677,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 431,
+          "runs": 1293,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 224,
+          "runs": 672,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 502,
+          "runs": 1506,
+          "files": [],
+          "authorCalls": 0
+        }
+      ],
+      "changesInWindow": 5
+    },
+    {
+      "id": "15",
+      "name": "群岛分仓调拨",
+      "started": 1798267078478,
+      "ended": 1798268289120,
+      "sourceVersions": 6,
+      "evolution": 5408,
+      "completeCases": 16295,
+      "elapsed": 1210642,
+      "activeUntil": 1798268327089,
+      "commandAt": 1798267019758,
+      "turnStart": 1798266996049,
+      "hasSource": true,
+      "hasTest": true,
+      "hasBrief": true,
+      "authorOperations": 46,
+      "guideVersions": 8,
+      "testVersions": 9,
+      "observedChanges": [
+        {
+          "at": 1798267127504,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267142521,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267202684,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267262815,
+          "files": [
+            "test",
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267277860,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267307903,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267322913,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267458121,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267503188,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267563294,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267653431,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267743572,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267758594,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267818833,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267879057,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267924697,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798268015689,
+          "files": [
+            "guide"
+          ]
+        }
+      ],
+      "authorCalls": [
+        1798267100906,
+        1798267116149,
+        1798267121286,
+        1798267158342,
+        1798267166826,
+        1798267181945,
+        1798267202901,
+        1798267224907,
+        1798267243419,
+        1798267253985,
+        1798267262128,
+        1798267273583,
+        1798267278049,
+        1798267297041,
+        1798267306677,
+        1798267311546,
+        1798267325384,
+        1798267341506,
+        1798267410220,
+        1798267438070,
+        1798267456999,
+        1798267469862,
+        1798267477500,
+        1798267483753,
+        1798267495184,
+        1798267500955,
+        1798267512834,
+        1798267528507,
+        1798267550169,
+        1798267627361,
+        1798267647484,
+        1798267666554,
+        1798267710443,
+        1798267733696,
+        1798267751138,
+        1798267757643,
+        1798267786339,
+        1798267811427,
+        1798267868180,
+        1798267874553,
+        1798267891989,
+        1798267912498,
+        1798267919848,
+        1798268010226,
+        1798268030142,
+        1798268131848
+      ],
+      "cpuMs": 92157,
+      "boundCases": 16139,
+      "boundCandidates": 5363,
+      "minutes": [
+        {
+          "c": 49,
+          "runs": 147,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 79,
+          "runs": 237,
+          "files": [
+            "source"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 108,
+          "runs": 324,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 4
+        },
+        {
+          "c": 96,
+          "runs": 298,
+          "files": [
+            "test",
+            "guide",
+            "source",
+            "test"
+          ],
+          "authorCalls": 6
+        },
+        {
+          "c": 91,
+          "runs": 273,
+          "files": [
+            "source"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 77,
+          "runs": 231,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 48,
+          "runs": 154,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 5
+        },
+        {
+          "c": 130,
+          "runs": 390,
+          "files": [
+            "source"
+          ],
+          "authorCalls": 4
+        },
+        {
+          "c": 307,
+          "runs": 921,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 0
+        },
+        {
+          "c": 504,
+          "runs": 1512,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 431,
+          "runs": 1293,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 138,
+          "runs": 414,
+          "files": [
+            "guide",
+            "test"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 151,
+          "runs": 453,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 1
+        },
+        {
+          "c": 44,
+          "runs": 132,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 4
+        },
+        {
+          "c": 88,
+          "runs": 264,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 1
+        },
+        {
+          "c": 577,
+          "runs": 1731,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 530,
+          "runs": 1590,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 449,
+          "runs": 1347,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 141,
+          "runs": 423,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 430,
+          "runs": 1290,
+          "files": [],
+          "authorCalls": 0
+        }
+      ],
+      "changesInWindow": 5
+    },
+    {
+      "id": "16",
+      "name": "群岛工坊排程",
+      "started": 1798267078486,
+      "ended": 1798268289318,
+      "sourceVersions": 5,
+      "evolution": 7346,
+      "completeCases": 22099,
+      "elapsed": 1210832,
+      "activeUntil": 1798268328074,
+      "commandAt": 1798267026401,
+      "turnStart": 1798267005029,
+      "hasSource": true,
+      "hasTest": true,
+      "hasBrief": true,
+      "authorOperations": 41,
+      "guideVersions": 5,
+      "testVersions": 7,
+      "observedChanges": [
+        {
+          "at": 1798267142521,
+          "files": [
+            "source",
+            "test"
+          ]
+        },
+        {
+          "at": 1798267172606,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267307903,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267322913,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267428056,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267503188,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267653431,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267728550,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267743572,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267758594,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267803749,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267924697,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267970107,
+          "files": [
+            "source"
+          ]
+        }
+      ],
+      "authorCalls": [
+        1798267088226,
+        1798267110305,
+        1798267120401,
+        1798267140728,
+        1798267146676,
+        1798267163622,
+        1798267174462,
+        1798267200480,
+        1798267216630,
+        1798267235537,
+        1798267293172,
+        1798267308656,
+        1798267373309,
+        1798267389927,
+        1798267405894,
+        1798267417946,
+        1798267421796,
+        1798267429983,
+        1798267436240,
+        1798267439802,
+        1798267454119,
+        1798267499291,
+        1798267557477,
+        1798267634825,
+        1798267643279,
+        1798267713899,
+        1798267726916,
+        1798267729735,
+        1798267737718,
+        1798267741266,
+        1798267744933,
+        1798267754241,
+        1798267869720,
+        1798267880468,
+        1798267895259,
+        1798267908611,
+        1798267929984,
+        1798267945897,
+        1798267955497,
+        1798268055775,
+        1798268130055
+      ],
+      "cpuMs": 122562,
+      "boundCases": 22030,
+      "boundCandidates": 7330,
+      "minutes": [
+        {
+          "c": 116,
+          "runs": 358,
+          "files": [],
+          "authorCalls": 3
+        },
+        {
+          "c": 105,
+          "runs": 315,
+          "files": [
+            "source",
+            "test",
+            "guide"
+          ],
+          "authorCalls": 4
+        },
+        {
+          "c": 228,
+          "runs": 684,
+          "files": [],
+          "authorCalls": 3
+        },
+        {
+          "c": 220,
+          "runs": 670,
+          "files": [
+            "source"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 163,
+          "runs": 489,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 1
+        },
+        {
+          "c": 226,
+          "runs": 678,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 6
+        },
+        {
+          "c": 230,
+          "runs": 690,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 219,
+          "runs": 657,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 580,
+          "runs": 1740,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 420,
+          "runs": 1260,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 553,
+          "runs": 1659,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 4
+        },
+        {
+          "c": 192,
+          "runs": 576,
+          "files": [
+            "test",
+            "source"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 157,
+          "runs": 471,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 0
+        },
+        {
+          "c": 43,
+          "runs": 129,
+          "files": [],
+          "authorCalls": 4
+        },
+        {
+          "c": 90,
+          "runs": 280,
+          "files": [
+            "test",
+            "source"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 595,
+          "runs": 1785,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 616,
+          "runs": 1848,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 530,
+          "runs": 1590,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 315,
+          "runs": 945,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 534,
+          "runs": 1602,
+          "files": [],
+          "authorCalls": 0
+        }
+      ],
+      "changesInWindow": 4
+    },
+    {
+      "id": "17",
+      "name": "六岛轮值议会",
+      "started": 1798267078483,
+      "ended": 1798268289324,
+      "sourceVersions": 5,
+      "evolution": 5382,
+      "completeCases": 16207,
+      "elapsed": 1210841,
+      "activeUntil": 1798268341727,
+      "commandAt": 1798267033883,
+      "turnStart": 1798267015649,
+      "hasSource": true,
+      "hasTest": true,
+      "hasBrief": true,
+      "authorOperations": 43,
+      "guideVersions": 10,
+      "testVersions": 5,
+      "observedChanges": [
+        {
+          "at": 1798267142521,
+          "files": [
+            "test",
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267157545,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267247767,
+          "files": [
+            "source",
+            "test",
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267262815,
+          "files": [
+            "source",
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267383005,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267578342,
+          "files": [
+            "source",
+            "test",
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267593368,
+          "files": [
+            "test",
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267668445,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267698497,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267954867,
+          "files": [
+            "guide"
+          ]
+        }
+      ],
+      "authorCalls": [
+        1798267091002,
+        1798267099233,
+        1798267114515,
+        1798267134676,
+        1798267148303,
+        1798267162753,
+        1798267182072,
+        1798267213502,
+        1798267218654,
+        1798267233520,
+        1798267239336,
+        1798267247356,
+        1798267255736,
+        1798267271758,
+        1798267359477,
+        1798267368191,
+        1798267378341,
+        1798267444826,
+        1798267449909,
+        1798267454444,
+        1798267459766,
+        1798267464874,
+        1798267476595,
+        1798267486862,
+        1798267565108,
+        1798267570871,
+        1798267576850,
+        1798267585421,
+        1798267591268,
+        1798267655785,
+        1798267661375,
+        1798267664498,
+        1798267669548,
+        1798267672498,
+        1798267687661,
+        1798267753268,
+        1798267765050,
+        1798267787596,
+        1798267858466,
+        1798267928208,
+        1798267947518,
+        1798268022345,
+        1798268107457
+      ],
+      "cpuMs": 91734,
+      "boundCases": 16135,
+      "boundCandidates": 5365,
+      "minutes": [
+        {
+          "c": 25,
+          "runs": 75,
+          "files": [],
+          "authorCalls": 4
+        },
+        {
+          "c": 56,
+          "runs": 168,
+          "files": [
+            "test",
+            "guide",
+            "source"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 63,
+          "runs": 199,
+          "files": [
+            "source",
+            "test",
+            "guide"
+          ],
+          "authorCalls": 6
+        },
+        {
+          "c": 112,
+          "runs": 336,
+          "files": [
+            "source",
+            "guide"
+          ],
+          "authorCalls": 1
+        },
+        {
+          "c": 116,
+          "runs": 348,
+          "files": [],
+          "authorCalls": 3
+        },
+        {
+          "c": 69,
+          "runs": 207,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 0
+        },
+        {
+          "c": 54,
+          "runs": 162,
+          "files": [],
+          "authorCalls": 7
+        },
+        {
+          "c": 76,
+          "runs": 228,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 435,
+          "runs": 1315,
+          "files": [
+            "source",
+            "test",
+            "guide",
+            "test",
+            "guide"
+          ],
+          "authorCalls": 5
+        },
+        {
+          "c": 324,
+          "runs": 972,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 5
+        },
+        {
+          "c": 457,
+          "runs": 1371,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 1
+        },
+        {
+          "c": 132,
+          "runs": 396,
+          "files": [],
+          "authorCalls": 3
+        },
+        {
+          "c": 122,
+          "runs": 366,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 25,
+          "runs": 75,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 95,
+          "runs": 285,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 585,
+          "runs": 1755,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 590,
+          "runs": 1770,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 469,
+          "runs": 1407,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 237,
+          "runs": 711,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 440,
+          "runs": 1320,
+          "files": [],
+          "authorCalls": 0
+        }
+      ],
+      "changesInWindow": 4
+    },
+    {
+      "id": "18",
+      "name": "群岛中继网",
+      "started": 1798267078488,
+      "ended": 1798268289322,
+      "sourceVersions": 4,
+      "evolution": 5077,
+      "completeCases": 15282,
+      "elapsed": 1210834,
+      "activeUntil": 1798268327519,
+      "commandAt": 1798267042006,
+      "turnStart": 1798267024619,
+      "hasSource": true,
+      "hasTest": true,
+      "hasBrief": true,
+      "authorOperations": 32,
+      "guideVersions": 7,
+      "testVersions": 4,
+      "observedChanges": [
+        {
+          "at": 1798267127504,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267157545,
+          "files": [
+            "source",
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267187638,
+          "files": [
+            "source",
+            "test"
+          ]
+        },
+        {
+          "at": 1798267277860,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267383005,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267398024,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267413039,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267488175,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267563294,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267863998,
+          "files": [
+            "guide"
+          ]
+        }
+      ],
+      "authorCalls": [
+        1798267082876,
+        1798267101312,
+        1798267106132,
+        1798267123643,
+        1798267137140,
+        1798267148616,
+        1798267172532,
+        1798267178547,
+        1798267202765,
+        1798267271827,
+        1798267275906,
+        1798267280549,
+        1798267355060,
+        1798267371920,
+        1798267385135,
+        1798267390136,
+        1798267453125,
+        1798267464496,
+        1798267474261,
+        1798267481651,
+        1798267543924,
+        1798267551966,
+        1798267559113,
+        1798267691873,
+        1798267701070,
+        1798267762985,
+        1798267773360,
+        1798267849193,
+        1798267859363,
+        1798267927584,
+        1798267949404,
+        1798268083517
+      ],
+      "cpuMs": 91829,
+      "boundCases": 14979,
+      "boundCandidates": 4983,
+      "minutes": [
+        {
+          "c": 28,
+          "runs": 84,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 5
+        },
+        {
+          "c": 25,
+          "runs": 85,
+          "files": [
+            "source",
+            "guide",
+            "source",
+            "test"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 116,
+          "runs": 348,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 89,
+          "runs": 267,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 98,
+          "runs": 294,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 67,
+          "runs": 211,
+          "files": [
+            "test",
+            "guide",
+            "source"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 48,
+          "runs": 144,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 4
+        },
+        {
+          "c": 148,
+          "runs": 444,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 406,
+          "runs": 1218,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 1
+        },
+        {
+          "c": 314,
+          "runs": 942,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 401,
+          "runs": 1203,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 113,
+          "runs": 339,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 133,
+          "runs": 399,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 32,
+          "runs": 96,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 1
+        },
+        {
+          "c": 74,
+          "runs": 222,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 529,
+          "runs": 1587,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 503,
+          "runs": 1509,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 440,
+          "runs": 1320,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 146,
+          "runs": 438,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 418,
+          "runs": 1254,
+          "files": [],
+          "authorCalls": 0
+        }
+      ],
+      "changesInWindow": 3
+    },
+    {
+      "id": "19",
+      "name": "旧件再上岗",
+      "started": 1798267078482,
+      "ended": 1798268289298,
+      "sourceVersions": 10,
+      "evolution": 7415,
+      "completeCases": 22356,
+      "elapsed": 1210816,
+      "activeUntil": 1798268327623,
+      "commandAt": 1798267050471,
+      "turnStart": 1798267032792,
+      "hasSource": true,
+      "hasTest": true,
+      "hasBrief": true,
+      "authorOperations": 48,
+      "guideVersions": 5,
+      "testVersions": 9,
+      "observedChanges": [
+        {
+          "at": 1798267157545,
+          "files": [
+            "source",
+            "test"
+          ]
+        },
+        {
+          "at": 1798267187638,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267217716,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267232734,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267247767,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267262815,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267292889,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267307903,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267352956,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267488175,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267533249,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267548270,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267623403,
+          "files": [
+            "source",
+            "test",
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267743572,
+          "files": [
+            "source",
+            "test"
+          ]
+        },
+        {
+          "at": 1798267758594,
+          "files": [
+            "source"
+          ]
+        },
+        {
+          "at": 1798267924697,
+          "files": [
+            "test"
+          ]
+        }
+      ],
+      "authorCalls": [
+        1798267081984,
+        1798267107993,
+        1798267114301,
+        1798267125797,
+        1798267131042,
+        1798267154096,
+        1798267157646,
+        1798267172095,
+        1798267201195,
+        1798267207595,
+        1798267220645,
+        1798267229510,
+        1798267240821,
+        1798267251129,
+        1798267263879,
+        1798267274815,
+        1798267280475,
+        1798267285850,
+        1798267297271,
+        1798267323434,
+        1798267337434,
+        1798267348218,
+        1798267352596,
+        1798267429134,
+        1798267477945,
+        1798267491740,
+        1798267508054,
+        1798267514821,
+        1798267520614,
+        1798267525543,
+        1798267589436,
+        1798267598768,
+        1798267609689,
+        1798267615247,
+        1798267618205,
+        1798267621811,
+        1798267647846,
+        1798267729939,
+        1798267735518,
+        1798267739684,
+        1798267743745,
+        1798267809776,
+        1798267883710,
+        1798267893858,
+        1798267909613,
+        1798267919044,
+        1798267952309,
+        1798267963135
+      ],
+      "cpuMs": 127000,
+      "boundCases": 22131,
+      "boundCandidates": 7347,
+      "minutes": [
+        {
+          "c": 27,
+          "runs": 81,
+          "files": [],
+          "authorCalls": 5
+        },
+        {
+          "c": 48,
+          "runs": 154,
+          "files": [
+            "source",
+            "test",
+            "source"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 203,
+          "runs": 619,
+          "files": [
+            "source",
+            "test",
+            "guide"
+          ],
+          "authorCalls": 6
+        },
+        {
+          "c": 182,
+          "runs": 556,
+          "files": [
+            "guide",
+            "test",
+            "source"
+          ],
+          "authorCalls": 5
+        },
+        {
+          "c": 265,
+          "runs": 795,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 4
+        },
+        {
+          "c": 193,
+          "runs": 579,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 252,
+          "runs": 756,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 273,
+          "runs": 839,
+          "files": [
+            "test",
+            "source"
+          ],
+          "authorCalls": 4
+        },
+        {
+          "c": 760,
+          "runs": 2280,
+          "files": [],
+          "authorCalls": 5
+        },
+        {
+          "c": 481,
+          "runs": 1443,
+          "files": [
+            "source",
+            "test",
+            "guide"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 532,
+          "runs": 1606,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 104,
+          "runs": 312,
+          "files": [
+            "source",
+            "test",
+            "source"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 191,
+          "runs": 573,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 114,
+          "runs": 342,
+          "files": [],
+          "authorCalls": 3
+        },
+        {
+          "c": 98,
+          "runs": 294,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 628,
+          "runs": 1884,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 622,
+          "runs": 1866,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 563,
+          "runs": 1689,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 211,
+          "runs": 633,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 551,
+          "runs": 1653,
+          "files": [],
+          "authorCalls": 0
+        }
+      ],
+      "changesInWindow": 9
+    },
+    {
+      "id": "20",
+      "name": "灯塔夜航接力",
+      "started": 1798267078489,
+      "ended": 1798268289227,
+      "sourceVersions": 3,
+      "evolution": 5742,
+      "completeCases": 17267,
+      "elapsed": 1210738,
+      "activeUntil": 1798268326051,
+      "commandAt": 1798267061511,
+      "turnStart": 1798267043216,
+      "hasSource": true,
+      "hasTest": true,
+      "hasBrief": true,
+      "authorOperations": 34,
+      "guideVersions": 5,
+      "testVersions": 5,
+      "observedChanges": [
+        {
+          "at": 1798267142521,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267157545,
+          "files": [
+            "source",
+            "test"
+          ]
+        },
+        {
+          "at": 1798267172606,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267217716,
+          "files": [
+            "source",
+            "test"
+          ]
+        },
+        {
+          "at": 1798267262815,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267548270,
+          "files": [
+            "guide"
+          ]
+        },
+        {
+          "at": 1798267668445,
+          "files": [
+            "test"
+          ]
+        },
+        {
+          "at": 1798267758594,
+          "files": [
+            "guide"
+          ]
+        }
+      ],
+      "authorCalls": [
+        1798267096431,
+        1798267111820,
+        1798267116377,
+        1798267129886,
+        1798267136540,
+        1798267143278,
+        1798267148036,
+        1798267163410,
+        1798267179532,
+        1798267202703,
+        1798267210480,
+        1798267218627,
+        1798267230055,
+        1798267237202,
+        1798267247607,
+        1798267309365,
+        1798267377635,
+        1798267453424,
+        1798267516873,
+        1798267526840,
+        1798267534182,
+        1798267598289,
+        1798267666425,
+        1798267669038,
+        1798267732313,
+        1798267739622,
+        1798267745868,
+        1798267749029,
+        1798267810460,
+        1798267876617,
+        1798267953478,
+        1798267962250,
+        1798268037454,
+        1798268189510
+      ],
+      "cpuMs": 93250,
+      "boundCases": 17195,
+      "boundCandidates": 5725,
+      "minutes": [
+        {
+          "c": 31,
+          "runs": 93,
+          "files": [],
+          "authorCalls": 5
+        },
+        {
+          "c": 68,
+          "runs": 204,
+          "files": [
+            "test",
+            "source",
+            "test",
+            "guide"
+          ],
+          "authorCalls": 4
+        },
+        {
+          "c": 102,
+          "runs": 316,
+          "files": [
+            "source",
+            "test"
+          ],
+          "authorCalls": 6
+        },
+        {
+          "c": 102,
+          "runs": 306,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 1
+        },
+        {
+          "c": 98,
+          "runs": 294,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 83,
+          "runs": 249,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 67,
+          "runs": 201,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 135,
+          "runs": 405,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 436,
+          "runs": 1308,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 401,
+          "runs": 1203,
+          "files": [
+            "test"
+          ],
+          "authorCalls": 2
+        },
+        {
+          "c": 529,
+          "runs": 1587,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 115,
+          "runs": 345,
+          "files": [
+            "guide"
+          ],
+          "authorCalls": 3
+        },
+        {
+          "c": 152,
+          "runs": 456,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 31,
+          "runs": 93,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 100,
+          "runs": 300,
+          "files": [],
+          "authorCalls": 2
+        },
+        {
+          "c": 554,
+          "runs": 1662,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 599,
+          "runs": 1797,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 436,
+          "runs": 1308,
+          "files": [],
+          "authorCalls": 0
+        },
+        {
+          "c": 283,
+          "runs": 849,
+          "files": [],
+          "authorCalls": 1
+        },
+        {
+          "c": 458,
+          "runs": 1374,
+          "files": [],
+          "authorCalls": 0
+        }
+      ],
+      "changesInWindow": 2
+    }
+  ]
+}
