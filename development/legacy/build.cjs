@@ -1,0 +1,10 @@
+const fs=require("node:fs"),path=require("node:path"),vm=require("node:vm");
+const read=name=>fs.readFileSync(path.join(__dirname,name),"utf8").replace(/^\uFEFF/,"");
+const engine=["core.js",...Array.from({length:20},(_,i)=>"modules/"+String(i+1).padStart(2,"0")+".js"),"planner.js"].map(read).join("\n");
+vm.runInThisContext(engine);
+const audit=T.audit();console.log(JSON.stringify(audit));if(audit.failed)throw Error("Engine invariant violation");
+let content=read("app.html");
+for(const [key,value] of Object.entries({STYLE:read("style.css"),ENGINE:engine,UI:read("ui.js")}))content=content.replace("/*"+key+"*/",()=>value);
+const target=path.resolve(__dirname,"../../outputs/潮汐群岛.html");
+fs.writeFileSync(target,content);
+console.log("Built",fs.statSync(target).size,"bytes");
